@@ -2,7 +2,7 @@
 
 ## 环境准备
 
-1. VPS Linux 服务器, 创建一个专门的用户( 如: ruby )用于发布( 推荐 Ubuntu >= 12.04 稳定版本 )
+1. VPS Linux 服务器, 创建一个专门的用户( 如: ruby )用于发布( 推荐 Ubuntu >= 12.04 稳定版本 ), 并且安装了 git, 并可以获取远程仓库的代码( 例如 github 上创建一个 deploy key )
 2. Ruby( >= 2.0.0 ) 环境( 推荐 rvm, rbenv 也可以, 需要你简单定制 )
 3. Mongodb 数据库
 4. nginx
