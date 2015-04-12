@@ -113,4 +113,4 @@ Ruby on Rails 应用的第一次发布难免遇到各种问题, 这里的发布�
 
 如果有任何问题, 欢迎开 issue 讨论.
 
-已有讨论:  https://github.com/windy/wblog/issues/36
+相关讨论:  https://github.com/windy/wblog/issues/36
